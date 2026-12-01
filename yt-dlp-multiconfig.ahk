@@ -1,11 +1,10 @@
 ;@Ahk2Exe-SetCopyright    Dobbelina
 ;@Ahk2Exe-SetDescription  yt-dlp-multiconfig
-;@Ahk2Exe-SetFileVersion   1.2.0.0
+;@Ahk2Exe-SetFileVersion   1.3.0.0
 ;@Ahk2Exe-SetProductName   yt-dlp-multiconfig.exe
-;@Ahk2Exe-SetProductVersion   1.2.0.0
+;@Ahk2Exe-SetProductVersion   1.3.0.0
 
 #NoEnv
-#Include PageUrl.ahk
 SetBatchLines, -1
 SetWorkingDir %A_ScriptDir%
 dir = %A_ScriptDir%\presets
@@ -17,7 +16,8 @@ IniWrite, Path to executable with double ""double"" quotes if space in filepath,
 IniWrite, mp4 video + subs ass convert, %IniName%, Options, Preset1
 IniWrite, mp3 audio only, %IniName%, Options, Preset2
 IniWrite, Subs only original format, %IniName%, Options, Preset3
-IniWrite, p, %IniName%, Options, Shortcut
+IniWrite, p, %IniName%, Options, Shortcut download Ctrl+
+IniWrite, c, %IniName%, Options, Firefox Shortcut Alt+
 IniWrite, off, %IniName%, Options, Debug
 FileCreateDir, %dir%
 FileInstall presets\preset1.txt, presets\preset1.txt
@@ -30,7 +30,8 @@ IniRead, ProgramPath, yt-dlp-multiconfig.ini, Options, ProgramPath
 IniRead, Preset1, yt-dlp-multiconfig.ini, Options, Preset1
 IniRead, Preset2, yt-dlp-multiconfig.ini, Options, Preset2
 IniRead, Preset3, yt-dlp-multiconfig.ini, Options, Preset3
-IniRead, Shortcut, yt-dlp-multiconfig.ini, Options, Shortcut
+IniRead, Shortcut, yt-dlp-multiconfig.ini, Options, Shortcut download Ctrl+
+IniRead, Firefox, yt-dlp-multiconfig.ini, Options, Firefox Shortcut Alt+
 
 Progress,B2 fs18 c0 zh0  w350 h30 CW4e8af2 CTFFFFFF,Download = Ctrl + %Shortcut% F4 To Exit ,, yt-dlp-dl-Notification
 Fader()
@@ -75,20 +76,22 @@ Fader()
 ExitApp
 
 DownloadWithPreset(Opt) {
-  global ProgramPath
+  global ProgramPath, Firefox
   IniRead, Debug, yt-dlp-multiconfig.ini, Options, Debug
   Progress, off
-  accData:= GetAccData() 
-  url := accData.2
+  if !RegExMatch(clipboard, "^https?:\/\/") {
+    Clipboard := ""
+    Send, !%Firefox%
+    ClipWait, 1
+  }
   RegExMatch(clipboard, "^(?:https?:\/\/)?(?:[^@\/\n]+@)?(?:www\.)?([^:\/?\n]+)\/", pagelink)
   if (pagelink)
-  url := clipboard 
-  RegExMatch(accData.2, "^(?:https?:\/\/)?(?:[^@\/\n]+@)?(?:www\.)?([^:\/?\n]+)\/", referer)
+  url := clipboard, referer := pagelink
   if (Debug != "off") {
-    Run, %comspec% /k %ProgramPath% --config-locations %Opt% --referer %referer% %url%
-  } 
+    Run, %comspec% /k %ProgramPath% --config-locations "%Opt%" --referer "%referer%" "%url%"
+  }
   else {
-    Run, %ProgramPath% --config-locations %Opt% --referer %referer% %url%
+    Run, %ProgramPath% --config-locations "%Opt%" --referer "%referer%" "%url%"
   }
 }
 
