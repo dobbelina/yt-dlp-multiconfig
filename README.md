@@ -15,7 +15,8 @@ First time you run it it will create a settings file called yt-dlp-multiconfig.i
 Open that file with a texteditor and edit the path to yt-dlp.exe.   
 A folder is also created called presets, where the **3 config files** are located.  
 The `-P` switch in the config files sets the download location for the videos/subtitles etc  
-Please delete any pre-existing config files or they will interfere with this program.
+Please delete any pre-existing config files or they will interfere with this program.  
+For more thorough info add `--verbose` to the config file/s
 
 It is higly recommended to add yt-dlp to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
 It is also recommended to download ffmpeg.exe and put in the same folder as yt-dlp.exe.
@@ -25,7 +26,8 @@ so you can choose your own key combination in Customize keyboard shortcuts in Fi
 In yt-dlp-multiconfig the "Copy Tab URL" default shortcut is **Alt + C**, but it can be changed in yt-dlp-multiconfig.ini  
 (Alt + any other key)
  
-If you want to change the shortcut key **Ctrl + p** you can do that as well to start the download process.  
+If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that to 
+in yt-dlp-multiconfig.ini  
 To exit the program press **F4**
 
 If you have several links on a page, right click and select "Copy link", then that link will be
@@ -33,8 +35,7 @@ downloaded instead of the current page link, when executing the download process
 
 **yt-dlp-multiconfig.ini Settings:**  
 The Preset options can be named anything you want, reflecting what you put in the config files.  
-If you change Debug to "on" yt-dlp will stay open for debugging purposes.  
-For more thorough info add `--verbose` to the config file/s  
+If you change Debug to "on" yt-dlp will stay open for debugging purposes.    
 
 Example below where yt-dlp has no path because it's added to the path variable:
 ```
