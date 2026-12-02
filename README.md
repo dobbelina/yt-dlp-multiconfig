@@ -22,7 +22,7 @@ It is also recommended to download ffmpeg.exe and put in the same folder as yt-d
 
 You can now copy the current Firefox tab's URL with a keyboard shortcut. No shortcut is assigned by default,  
 so you can choose your own key combination in Customize keyboard shortcuts in Firefox Settings "Copy Tab URL".  
-In yt-dlp-multiconfig the "Copy Tab URL" shortcut, **Alt + C** is the default, but can be changed in yt-dlp-multiconfig.ini  
+In yt-dlp-multiconfig the "Copy Tab URL" default shortcut is **Alt + C**, but it can be changed in yt-dlp-multiconfig.ini  
 (Alt + any other key)
  
 If you want to change the shortcut key **Ctrl + p** you can do that as well to start the download process.  
