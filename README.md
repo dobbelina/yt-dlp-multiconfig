@@ -7,7 +7,7 @@ yt-dlp program https://github.com/yt-dlp/yt-dlp
 _**Features**_
 - _3 different yt-dlp config options_
 - _Passes referer url to yt-dlp_
-- _Makes use of Firefox new "Copy Tab URL" function_
+- _Makes use of Firefox new "Copy Tab URL" shortcut_
   
   **Instructions**  
 Put yt-dlp-multiconfig.exe in a folder of your choice.  
