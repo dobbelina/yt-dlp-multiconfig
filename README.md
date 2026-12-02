@@ -16,7 +16,6 @@ Open that file with a texteditor and edit the path to yt-dlp.exe.
 A folder is also created called presets, where the **3 config files** are located.  
 The `-P` switch in the config files sets the download location for the videos/subtitles etc  
 Please delete any pre-existing config files or they will interfere with this program.  
-For more thorough info add `--verbose` to the config file/s
 
 It is higly recommended to add yt-dlp to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
 It is also recommended to download ffmpeg.exe and put in the same folder as yt-dlp.exe.
@@ -35,7 +34,8 @@ downloaded instead of the current page link, when executing the download process
 
 **yt-dlp-multiconfig.ini Settings:**  
 The Preset options can be named anything you want, reflecting what you put in the config files.  
-If you change Debug to `on` yt-dlp will stay open for debugging purposes.    
+If you change Debug to `on` yt-dlp will stay open for debugging purposes.  
+For more thorough info add `--verbose` to the config file/s
 
 Example below where yt-dlp has no path because it's added to the path variable:
 ```
