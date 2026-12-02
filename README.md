@@ -35,7 +35,7 @@ downloaded instead of the current page link, when executing the download process
 
 **yt-dlp-multiconfig.ini Settings:**  
 The Preset options can be named anything you want, reflecting what you put in the config files.  
-If you change Debug to "on" yt-dlp will stay open for debugging purposes.    
+If you change Debug to `on` yt-dlp will stay open for debugging purposes.    
 
 Example below where yt-dlp has no path because it's added to the path variable:
 ```
