@@ -27,7 +27,7 @@ In yt-dlp-multiconfig the "Copy Tab URL" default shortcut is **Alt + C**, but it
 (Alt + any other key)
  
 If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that to 
-in yt-dlp-multiconfig.ini  
+in yt-dlp-multiconfig.ini, (Ctrl + any other key)
 To exit the program press **F4**
 
 If you have several links on a page, right click and select "Copy link", then that link will be
