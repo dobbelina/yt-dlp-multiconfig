@@ -83,6 +83,8 @@ DownloadWithPreset(Opt) {
     Clipboard := ""
     Send, !%Firefox%
     ClipWait, 1
+    if (Clipboard = "")
+      return
   }
   RegExMatch(clipboard, "^(?:https?:\/\/)?(?:[^@\/\n]+@)?(?:www\.)?([^:\/?\n]+)\/", pagelink)
   if (pagelink)
