@@ -3,7 +3,6 @@
 --write-subs
 --skip-download
 --restrict-filenames
---remote-components ejs:npm
 --cookies-from-browser firefox
 
 

@@ -5,7 +5,6 @@
 --write-subs
 --restrict-filenames
 --convert-subs ass
---remote-components ejs:npm
 --cookies-from-browser firefox
 
 

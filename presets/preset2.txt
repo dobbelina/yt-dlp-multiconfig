@@ -4,7 +4,6 @@
 -f 'ba'
 --audio-format mp3
 --restrict-filenames
---remote-components ejs:npm
 --cookies-from-browser firefox
 
 
