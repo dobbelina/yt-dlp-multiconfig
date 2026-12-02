@@ -80,9 +80,9 @@ DownloadWithPreset(Opt) {
   IniRead, Debug, yt-dlp-multiconfig.ini, Options, Debug
   Progress, off
   if !RegExMatch(clipboard, "^https?:\/\/") {
+	Clipboard := ""
     Loop, 3
     {
-      Clipboard := ""
       Send, !%Firefox%
       ClipWait, 0.5
       if RegExMatch(clipboard, "^https?:\/\/")
