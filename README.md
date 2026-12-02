@@ -1,7 +1,7 @@
 # yt-dlp-multiconfig ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 Browser utility for yt-dlp with multiple config files
 
-yt-dlp-multiconfig is a utility to facilitate downloads in Firefox or Chrome*[^1] [<sup>See below</sup>](#anchor-point) with the popular  
+yt-dlp-multiconfig is a utility to facilitate downloads in Firefox or Chrome*[^1] [<sup>See below</sup>](#chrome-extension) with the popular  
 yt-dlp program https://github.com/yt-dlp/yt-dlp
 
 _**Features**_
@@ -62,7 +62,7 @@ Download here: [yt-dlp-multiconfig.zip](https://github.com/dobbelina/yt-dlp-mult
 <p align="center"><img src="yt-dlp-multiconfig.png" width="600" /></p>
 
 ## \*Chrome extension
-[^1]: <a name="anchor-point"></a>Download extension [Here](https://raw.githubusercontent.com/dobbelina/yt-dlp-multiconfig/main/silent-copy-url-Chrome.zip), Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
+[^1]:Download extension [Here](https://raw.githubusercontent.com/dobbelina/yt-dlp-multiconfig/main/silent-copy-url-Chrome.zip), Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
 "Copy Tab URL" default shortcut is **Alt + C** but can be changed in the extension settings.  
 You can also download extensions from the [chrome web store](https://chromewebstore.google.com/detail/instant-copy-url/dhalfjnfoocnfpppmkpidbliccemicno), but they have an annoying pop-up when a URL is copied, my extension does not.
 
