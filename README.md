@@ -1,7 +1,7 @@
 # yt-dlp-multiconfig ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 Browser utility for yt-dlp with multiple config files
 
-yt-dlp-multiconfig is a utility to facilitate downloads in Firefox or Chrome*[^1] [<sup>See below</sup>](#chrome-extension) with the popular  
+yt-dlp-multiconfig is a utility to facilitate downloads in Firefox or Chrome*[^1] [<sup>See below</sup>](https://github.com/dobbelina/yt-dlp-multiconfig/blob/main/README.md#chrome-extension) with the popular  
 yt-dlp program https://github.com/yt-dlp/yt-dlp
 
 _**Features**_
