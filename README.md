@@ -1,11 +1,11 @@
 # yt-dlp-multiconfig ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 Browser utility for yt-dlp with multiple config files
 
-yt-dlp-multiconfig is a utility to facilitate downloads in any browser with the popular  
+yt-dlp-multiconfig is a utility to facilitate downloads in Firefox with the popular  
 yt-dlp program https://github.com/yt-dlp/yt-dlp
 
 _**Features**_
- - _Should work with all browsers_
+ - _Works only with Firefox_
  - _3 different config options_
   - _Passes referer url to yt-dlp_
   
@@ -14,10 +14,16 @@ Put yt-dlp-multiconfig.exe in a folder of your choice.
 First time you run it it will create a settings file called yt-dlp-multiconfig.ini in the same directory.  
 Open that file with a texteditor and edit the path to yt-dlp.exe.   
 A folder is also created called presets, where the **3 config files** are located.  
+The `-P` switch in the config files sets the download location for the videos/subtitles etc  
+Please delete any pre-existing config files or they will interfere with this program.
 
 It is higly recommended to add yt-dlp to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
 It is also recommended to download ffmpeg.exe and put in the same folder as yt-dlp.exe.
 
+You can now copy the current Firefox tab's URL with a keyboard shortcut. No shortcut is assigned by default,  
+so you can choose your own key combination in Customize keyboard shortcuts in Firefox Settings "Copy Tab URL".  
+In yt-dlp-multiconfig the "Copy Tab URL" shortcut, **Alt + C** is the default, but can be changed in yt-dlp-multiconfig.ini  
+(Alt + any other key)
  
 If you want to change the shortcut key **Ctrl + p** you can do that as well to start the download process.  
 To exit the program press **F4**
@@ -37,11 +43,10 @@ ProgramPath=yt-dlp
 Preset1=mp4 video + subs ass convert
 Preset2=mp3 audio only
 Preset3=Subs only original format
-Shortcut=p
+Shortcut download Ctrl+=p
+Firefox Shortcut Alt+=c
 Debug=off
 ```
-The `-P` switch in the config files sets the download location for the videos/subtitles etc  
-Please delete any pre-existing config files or they will interfere with this program.
 
 Download here: [yt-dlp-multiconfig.zip](https://github.com/dobbelina/yt-dlp-multiconfig/releases/latest/download/yt-dlp-multiconfig.zip)
 
