@@ -13,7 +13,7 @@ _**Features**_
 Put yt-dlp-multiconfig.exe in a folder of your choice.  
 First time you run it it will create a settings file called yt-dlp-multiconfig.ini in the same directory.  
 Open that file with a texteditor and edit the path to yt-dlp.exe.   
-A folder is also created called presets, where the **3 config files** are located.  
+A folder is also created called presets, where the **3 [config](https://github.com/dobbelina/yt-dlp-multiconfig/tree/main/presets) files** are located.  
 The `-P` switch in the config files sets the download location for the videos/subtitles etc  
 Please delete any pre-existing config files or they will interfere with this program.  
 
