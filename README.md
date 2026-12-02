@@ -63,7 +63,8 @@ Download here: [yt-dlp-multiconfig.zip](https://github.com/dobbelina/yt-dlp-mult
 ## \*Chrome extension
 <a name="anchor-point"></a>
 [^1]: Download extension [Here](https://raw.githubusercontent.com/dobbelina/yt-dlp-multiconfig/main/silent-copy-url-Chrome.zip), Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click Load unpacked button and point to extracted folder.  
-"Copy Tab URL" default shortcut is **Alt + C** but can be changed in the extension settings.
+"Copy Tab URL" default shortcut is **Alt + C** but can be changed in the extension settings.  
+You can also download extensions from the [chrome web store](URLhttps://chromewebstore.google.com/detail/instant-copy-url/dhalfjnfoocnfpppmkpidbliccemicno), but they have an annoying pop-up when a URL is copied, my extension does not.
 
 
 
