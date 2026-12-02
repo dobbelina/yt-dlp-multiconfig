@@ -80,12 +80,20 @@ DownloadWithPreset(Opt) {
   IniRead, Debug, yt-dlp-multiconfig.ini, Options, Debug
   Progress, off
   if !RegExMatch(clipboard, "^https?:\/\/") {
-    Clipboard := ""
-    Send, !%Firefox%
-    ClipWait, 1
-    if (Clipboard = "")
+    Loop, 3
+    {
+      Clipboard := ""
+      Send, !%Firefox%
+      ClipWait, 0.5
+      if RegExMatch(clipboard, "^https?:\/\/")
+        break
+    }
+    if !RegExMatch(clipboard, "^https?:\/\/") {
+	Progress, B2 fs18 c0 zh0 w225 h30 CWCf9797 CTFFFFFF, No valid URL found,, yt-dlp-dl-Notification
+	Fader()
       return
-  }
+	}
+    }
   RegExMatch(clipboard, "^(?:https?:\/\/)?(?:[^@\/\n]+@)?(?:www\.)?([^:\/?\n]+)\/", pagelink)
   if (pagelink)
   url := clipboard, referer := pagelink
