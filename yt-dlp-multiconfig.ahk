@@ -40,7 +40,7 @@ Hotkey,^%Shortcut%,DoIt
 Return
 
 DoIt:
-Progress,B2 fs16 c0 zh0  w400 h80 CW00CC00 CTFFFFFF,Press "1" %Preset1%`nPress "2" %Preset2%`nPress "3" %Preset3%
+Progress,B2 fs16 c0 zh0  w500 h80 CW00CC00 CTFFFFFF,Press "1" %Preset1%`nPress "2" %Preset2%`nPress "3" %Preset3%
 Loop {
 If (getKeyState("1", "P")) or (getKeyState("Numpad1", "P"))
 gosub, Label1
