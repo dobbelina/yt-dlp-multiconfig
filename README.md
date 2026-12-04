@@ -8,6 +8,7 @@ _**Features**_
 - _3 different yt-dlp config options_
 - _Passes referer url to yt-dlp_
 - _Makes use of Firefox new "Copy Tab URL" shortcut_
+- _Debug mode keeps command-line window open_
   
   **Instructions**  
 Put yt-dlp-multiconfig.exe in a folder of your choice.  
