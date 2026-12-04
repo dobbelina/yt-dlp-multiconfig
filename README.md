@@ -7,7 +7,7 @@ yt-dlp program https://github.com/yt-dlp/yt-dlp
 _**Features**_
 - _3 different yt-dlp config options_
 - _Passes referer url to yt-dlp_
-- _Makes use of Firefox new "Copy Tab URL" shortcut_
+- _Makes use of Firefox "Copy Tab URL" shortcut feature_
 - _Debug mode keeps command-line window open_
   
   **Instructions**  
@@ -65,7 +65,7 @@ Download here: [yt-dlp-multiconfig.zip](https://github.com/dobbelina/yt-dlp-mult
 <p align="center"><img src="yt-dlp-multiconfig.png" width="600" /></p>
 
 ## \*Chrome extension
-[^1]:Download extension [Here](https://raw.githubusercontent.com/dobbelina/yt-dlp-multiconfig/main/silent-copy-url-Chrome.zip), Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
+[^1]:Chrome extension bundled with the download, Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
 "Copy Tab URL" default shortcut is **Alt + C** but can be changed in the extension settings.  
 You can also download extensions from the [chrome web store](https://chromewebstore.google.com/detail/instant-copy-url/dhalfjnfoocnfpppmkpidbliccemicno), but they have an annoying pop-up when a URL is copied, my extension does not.
 
