@@ -17,7 +17,7 @@ A folder is also created called **presets**, where the **[3 config files](https:
 The `-P` switch in the config files sets the download location for the videos/subtitles etc  
 Please delete any pre-existing config files or they will interfere with this program.  
 
-It is higly recommended to add yt-dlp to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
+It is highly recommended to add yt-dlp to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
 It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) and put in the same folder as yt-dlp.exe,  
 as well as the JavaScript runtime [deno.exe](https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip)  
 (To get the latest solver scripts for deno you can add `--remote-components ejs:npm` to the config files)
@@ -28,7 +28,7 @@ Choose your own key combination in Customize keyboard shortcuts, (about:keyboard
 In yt-dlp-multiconfig the "Copy Tab URL" default shortcut is **Alt + C**, but it can be changed in yt-dlp-multiconfig.ini  
 (Alt + any other key)
  
-If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that to 
+If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that too
 in yt-dlp-multiconfig.ini, (Ctrl + any other key)  
 To exit the program press **F4**
 
