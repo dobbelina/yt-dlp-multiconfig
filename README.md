@@ -25,6 +25,7 @@ as well as the JavaScript runtime [deno.exe](https://github.com/denoland/deno/re
 If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that  
 in yt-dlp-multiconfig.ini, (Ctrl + any other key)  
 To exit the program press **F4**
+**Esc** cancels an initiated download.
 
 If you have several links on a page, right click and select "Copy link", then that link will be
 downloaded instead of the current page link, when executing the download process.
