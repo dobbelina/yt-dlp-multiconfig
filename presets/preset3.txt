@@ -1,6 +1,7 @@
 -P 'C:\ffmpeg'
 -o '%(title)s.%(ext)s'
 --write-subs
+--sub-langs all
 --skip-download
 --restrict-filenames
 --cookies-from-browser firefox

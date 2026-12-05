@@ -3,8 +3,8 @@
 -o '%(title)s.%(ext)s'
 -f 'bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4] / bv*+ba/b'
 --write-subs
+--sub-langs all
 --restrict-filenames
---convert-subs ass
 --cookies-from-browser firefox
 
 
