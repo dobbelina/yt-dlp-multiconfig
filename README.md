@@ -22,7 +22,7 @@ It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/buil
 as well as the JavaScript runtime [deno.exe](https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip)  
 (To get the latest solver scripts for deno you can add `--remote-components ejs:npm` to the config files)
 
-If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that too
+If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that  
 in yt-dlp-multiconfig.ini, (Ctrl + any other key)  
 To exit the program press **F4**
 
