@@ -18,8 +18,8 @@ The `-P` switch in the config files sets the download location for the videos/su
 Please delete any pre-existing config files or they will interfere with this program.  
 
 It is highly recommended to add yt-dlp.exe to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
-It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) and put in the same folder as yt-dlp.exe,  
-as well as the JavaScript runtime [deno.exe](https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip)  
+It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) <sup>Permalink</sup> and put in the same folder as yt-dlp.exe,  
+as well as the JavaScript runtime [deno.exe](https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip) <sup>Permalink</sup> 
 (To get the latest solver scripts for deno you can add `--remote-components ejs:npm` to the config files)
 
 If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that  
