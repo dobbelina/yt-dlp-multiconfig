@@ -33,7 +33,7 @@ downloaded instead of the current page link, when executing the download process
 **yt-dlp-multiconfig.ini Settings:**  
 The `Preset1-3` options can be named anything you want, reflecting what you put in the config files.  
 If you change to `Debug=on` yt-dlp will stay open for debugging purposes.  
-For more thorough info add `--verbose` to the [config](https://github.com/dobbelina/yt-dlp-multiconfig/blob/main/presets/preset1.txt) file/s
+For more thorough info add `--verbose` or `-vU` to the [config](https://github.com/dobbelina/yt-dlp-multiconfig/blob/main/presets/preset1.txt) file/s
 
 Example below where yt-dlp.exe has no path because it's added to the path variable:
 ```
